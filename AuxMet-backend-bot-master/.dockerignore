@@ -1,0 +1,16 @@
+.git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.log
+*.md
+*.db
+*.sqlite
+*.env
+.venv/
+.env/
+tests/
+notebooks/
+logs/ 
